@@ -1,6 +1,6 @@
 # Integrantes:
 - Lucero Gasparini Rodriguez (lucerogasparini@gmail.com)
-- Marco Ezequiel Fernandez (
+- Marco Ezequiel Fernandez (marcoeze14@gmail.com)
 
 # Descripcion
 El objetivo es crear un sistema de biblioteca donde una persona puede alquilar varios libros pero esos libros tienen un estado de "alquilado", en caso de ser true, no podra ser alquilado
@@ -96,6 +96,7 @@ COMMIT;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
 
 
 
