@@ -7,7 +7,7 @@ El objetivo es crear un sistema de biblioteca donde una persona puede alquilar v
 devuelta hasta que su estado sea false, en simples palabras el libro no puede ser alquilado por dos personas a la vez
 
 # DER
-(/DER.png)
+![Diagrama Entidad Relacion](/DER.png)
 
 # Codigo SQL
 -- phpMyAdmin SQL Dump
@@ -96,6 +96,7 @@ COMMIT;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
 
 
 
