@@ -8,7 +8,6 @@ devuelta hasta que su estado sea false, en simples palabras el libro no puede se
 
 # DER
 ![Diagrama Entidad Relacion](DER.png)
-
 # Codigo SQL
 -- phpMyAdmin SQL Dump
 -- version 5.2.1
@@ -96,6 +95,7 @@ COMMIT;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
 
 
 
